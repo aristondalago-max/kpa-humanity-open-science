@@ -2,5 +2,5 @@
 
 - **Destinatário:** SBM — Sociedade Brasileira de Matemática / Coordenação PROFMAT (`https://sbm.org.br/`)
 - **Pacote Submetido:** `PKG-A-CORPUS-PTBR-v1.0.0` (`22,400` problemas verificados em 10 famílias matemáticas e 5 níveis de dificuldade)
-- **Manifesto SHA-256:** `5d0211725b70e951ee5a8ec608d70a39530a4d0b34b331341c4eeb19d707cd30` · **Licença:** `CC-BY-4.0`
+- **Manifesto SHA-256:** `dd105fc723bbc50aeeee283fdccdd1b899659d1d943d61374a688682f09c3a02` · **Licença:** `CC-BY-4.0`
 - **Finalidade:** Reuso livre em listas de exercícios, oficinas de resolução de problemas e avaliação aberta de modelos de raciocínio matemático em língua portuguesa.
