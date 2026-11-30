@@ -2,7 +2,7 @@
 
 - **Destinatário:** IMPA / Portal da Matemática OBMEP (`https://portaldaobmep.impa.br/`)
 - **Pacote Submetido:** `PKG-A-CORPUS-PTBR-v1.0.0` (`22,400` questões únicas verificadas por duplo oráculo determinístico)
-- **Manifesto SHA-256:** `b6d1ebcd1b4054acf40b91776a6447aea2ffbfa26cc364846da6adeada20ac64` · **Licença:** `CC-BY-4.0`
+- **Manifesto SHA-256:** `425f131e41aa9940bdcdb4d40d4013425875960a167d2b0c772505ad568f3c8d` · **Licença:** `CC-BY-4.0`
 
 ## Resumo do Material Didático
 
