@@ -2,7 +2,7 @@
 
 - **Destinatário:** ABDEH — Associação Brasileira para o Desenvolvimento do Edifício Hospitalar (`https://abdeh.org.br/`)
 - **Pacote Submetido:** `PKG-B-ENERGIA-SAUDE-v1.0.0` (`8015` cenários hospitalares A4 Verde + `7806` cenários de microgrids críticos)
-- **Manifesto SHA-256:** `957cd6c15bc140f4e9f1f359f684fb5dce1df96d8fc20c566f4f951cde3e0271` · **Licença:** `CC-BY-4.0`
+- **Manifesto SHA-256:** `05051bf0a614aeceba2cec2d4ecbf5e15359151a805ed98478c587e75e26acc6` · **Licença:** `CC-BY-4.0`
 
 ## 1. Síntese para Engenharia Hospitalar
 
