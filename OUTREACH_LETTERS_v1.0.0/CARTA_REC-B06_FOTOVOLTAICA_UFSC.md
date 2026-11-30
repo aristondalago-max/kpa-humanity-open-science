@@ -2,7 +2,7 @@
 
 - **Destinatário:** Grupo Fotovoltaica / UFSC — Laboratório de Energia Solar da Universidade Federal de Santa Catarina (`https://fotovoltaica.ufsc.br/`)
 - **Pacote Submetido:** `PKG-B-ENERGIA-SAUDE-v1.0.0` (`31,379` cenários sintéticos únicos auditados nas 27 UFs)
-- **Manifesto SHA-256:** `d274fb4eb8edf5d27b28bdeebe975cdfe4a914ae62dfbf032e10732a125c2515` · **Licença:** `CC-BY-4.0`
+- **Manifesto SHA-256:** `3b7069572655840b9a3cf47e5840b95431aab8c98d8b47ad6e708ac8bc01d90e` · **Licença:** `CC-BY-4.0`
 
 ## 1. Objeto da Submissão Científica Aberta
 
