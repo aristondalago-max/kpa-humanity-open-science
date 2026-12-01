@@ -1,6 +1,6 @@
 # Encaminhamento de Base Aberta Verificada para Reuso Docente no PROFMAT (`REC-A04`)
 
 - **Destinatário:** SBM — Sociedade Brasileira de Matemática / Coordenação PROFMAT (`https://sbm.org.br/`)
-- **Pacote Submetido:** `PKG-A-CORPUS-PTBR-v1.0.0` (`23,302` problemas verificados em 10 famílias matemáticas e 5 níveis de dificuldade)
-- **Manifesto SHA-256:** `3f961a1ed90e9c24544e5a936451d7c099adbfda7dfdd54027591abb4104cdc3` · **Licença:** `CC-BY-4.0`
+- **Pacote Submetido:** `PKG-A-CORPUS-PTBR-v1.0.0` (`23,360` problemas verificados em 10 famílias matemáticas e 5 níveis de dificuldade)
+- **Manifesto SHA-256:** `425b20698e1e6ca2bc6a2709991ef03542dea0bdde940cc3e745789f256a3153` · **Licença:** `CC-BY-4.0`
 - **Finalidade:** Reuso livre em listas de exercícios, oficinas de resolução de problemas e avaliação aberta de modelos de raciocínio matemático em língua portuguesa.
