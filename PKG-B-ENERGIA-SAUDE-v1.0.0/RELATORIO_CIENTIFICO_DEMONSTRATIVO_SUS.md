@@ -1,9 +1,9 @@
 # Relatório Científico Demonstrativo — KPA Humanity: Energia para a Saúde (PKG-B-ENERGIA-SAUDE-v1.0.0)
 
 - **Missão:** Missão B — KPA Humanity: Energia para a Saúde (`MISSION_B_ENERGIA_SAUDE`)
-- **Versão:** `v1.0.0` · **Gerado em:** `2026-12-01T03:00:04-03:00`
+- **Versão:** `v1.0.0` · **Gerado em:** `2026-12-01T03:15:04-03:00`
 - **Nível de Validação Científica:** **`L2`** (Cálculos verificados por duplo oráculo determinístico `solve_a == solve_b`, cenários únicos deduplicados por `family:level:seed` e proveniência explícita das fontes públicas)
-- **Cenários Únicos Auditados (L2):** `32267` (de `40354` acertos L1 e `41375` execuções L0 — **`27 / 27 UFs`** cobertas)
+- **Cenários Únicos Auditados (L2):** `32340` (de `40441` acertos L1 e `41465` execuções L0 — **`27 / 27 UFs`** cobertas)
 - **Licença:** `CC-BY-4.0`
 
 ## 1. Aviso Metodológico Obrigatório (Distinção entre Tipologia Parametrizada e Unidade Individual)
@@ -17,10 +17,10 @@
 
 | Eixo de Modelagem | Cenários Únicos (L2) | Indicador Principal Simulado (Tipologias) | Incerteza / Observação Técnica |
 | --- | ---: | --- | --- |
-| **1. Dimensionamento Solar SUS (`cnes_solar_sus`)** | 7783 | Potência: **2,404,568 kWp** · Geração: **3535183.0 MWh/ano** · Potencial bruto: **R$ 2,974,265,297/ano** | PR entre 75% e 82%; ano de 365 dias |
-| **2. Otimização Ponta A4 Hospitalar (`aneel_tarifa_hospital`)** | 8242 | Custo atual: **R$ 1,931,199,990/mês** -> Otimizado: **R$ 1,347,765,290/mês** (Média: **R$ 70,788/mês** por hospital) | Deslocamento de ponta via bateria LFP + retrofit HVAC |
-| **3. Viabilidade sob Incerteza Climática (`vpl_incerteza_saude`)** | 8217 | Saldo líquido médio acumulado: **P10 = R$ 616,602** · **P50 = R$ 749,999** · **P90 = R$ 883,397** | Variação interanual GHI NASA POWER (-10% / 0% / +10%) |
-| **4. Autonomia de Microgrids Críticos (`energia_solar`)** | 8025 | Importação residual total: **283,947 kWh** · Reserva final em bateria: **315,146 kWh** | Balanço causal horário sem exportação líquida |
+| **1. Dimensionamento Solar SUS (`cnes_solar_sus`)** | 7801 | Potência: **2,410,221 kWp** · Geração: **3543301.2 MWh/ano** · Potencial bruto: **R$ 2,981,100,840/ano** | PR entre 75% e 82%; ano de 365 dias |
+| **2. Otimização Ponta A4 Hospitalar (`aneel_tarifa_hospital`)** | 8261 | Custo atual: **R$ 1,935,711,330/mês** -> Otimizado: **R$ 1,350,788,230/mês** (Média: **R$ 70,805/mês** por hospital) | Deslocamento de ponta via bateria LFP + retrofit HVAC |
+| **3. Viabilidade sob Incerteza Climática (`vpl_incerteza_saude`)** | 8236 | Saldo líquido médio acumulado: **P10 = R$ 616,759** · **P50 = R$ 750,175** · **P90 = R$ 883,591** | Variação interanual GHI NASA POWER (-10% / 0% / +10%) |
+| **4. Autonomia de Microgrids Críticos (`energia_solar`)** | 8042 | Importação residual total: **284,298 kWh** · Reserva final em bateria: **315,854 kWh** | Balanço causal horário sem exportação líquida |
 
 ## 3. Proveniência Auditada das Fontes Públicas (G1)
 
