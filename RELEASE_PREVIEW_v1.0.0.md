@@ -2,11 +2,11 @@
 
 - **Repositório Alvo:** `https://github.com/aristondalago-max/kpa-humanity-open-science`
 - **Tags:** `v1.0.0-preview` · `v1.0.0`
-- **Data de Geração:** `2026-12-01T07:00:04-03:00`
+- **Data de Geração:** `2026-12-01T07:15:04-03:00`
 - **Status de Governança (`L4`):** `PUBLICAÇÃO E ENCAMINHAMENTO INSTITUCIONAL AUTORIZADOS PELO OPERADOR (19/11/2026 07:15:27 BRT)`
 
 ## Resumo dos Artefatos Incluídos
 
-1. **`PKG-A-CORPUS-PTBR-v1.0.0`:** `23,579` questões matemáticas e combinatórias únicas verificadas em nível `L2/L4` (de `23,676` acertos `L1` e `28,364` execuções `L0`), acompanhadas de gabarito comentado em português, CSV, JSONL e manifesto SHA-256 (`94600106a97e05168affb6f81dd3a301108e6d5906261586254f07ab65ff6c55`).
-2. **`PKG-B-ENERGIA-SAUDE-v1.0.0`:** `33,424` estudos energéticos sintéticos únicos verificados em nível `L2/L4` (de `41,796` acertos `L1` e `42,850` execuções `L0` — cobrindo `27/27 UFs`), acompanhados de relatório científico demonstrativo com aviso explícito de cenários sintéticos, CSV, JSONL e manifesto SHA-256 (`39fd10a9c2839f604b4bcae392743afa1f9ffb33c24930c31b68be41fd2e1ceb`).
+1. **`PKG-A-CORPUS-PTBR-v1.0.0`:** `23,623` questões matemáticas e combinatórias únicas verificadas em nível `L2/L4` (de `23,720` acertos `L1` e `28,415` execuções `L0`), acompanhadas de gabarito comentado em português, CSV, JSONL e manifesto SHA-256 (`41756e3f9896f35cd19ff07fb4947d312c8ee8190d805e85a96640135527b44a`).
+2. **`PKG-B-ENERGIA-SAUDE-v1.0.0`:** `33,497` estudos energéticos sintéticos únicos verificados em nível `L2/L4` (de `41,888` acertos `L1` e `42,944` execuções `L0` — cobrindo `27/27 UFs`), acompanhados de relatório científico demonstrativo com aviso explícito de cenários sintéticos, CSV, JSONL e manifesto SHA-256 (`34c28c9700d6d615847b54762a0ccbad67bd32123077320482d84a841b1ff9f2`).
 3. **`OUTREACH_LETTERS_v1.0.0/`:** Cartas técnicas oficiais de encaminhamento institucional e convite à revisão metodológica (`L2 -> L3`) para **Grupo Fotovoltaica / UFSC (`REC-B06`)**, **ABDEH (`REC-B05`)**, **CONASS (`REC-B01`)**, **CONASEMS (`REC-B02`)**, **IMPA / OBMEP (`REC-A03`)** e **SBM / PROFMAT (`REC-A04`)**.
