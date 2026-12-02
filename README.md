@@ -1,6 +1,6 @@
 # KPA Humanity — Open Science: Educação Matemática & Energia para a Saúde Pública
 
-- **Versão do Release:** `v1.0.0` · **Atualizado em:** `2026-12-01T22:00:05-03:00`
+- **Versão do Release:** `v1.0.0` · **Atualizado em:** `2026-12-01T22:15:07-03:00`
 - **Licença:** `CC-BY-4.0` (Creative Commons Atribuição 4.0 Internacional)
 - **Nível de Validação Científica Atual:** **`L2`** (Verificação matemática automatizada por duplo oráculo determinístico independente `solve_a == solve_b` + proveniência de fontes públicas auditada + deduplicação estrita de cenários)
 
@@ -19,8 +19,8 @@
 
 | Pacote | Missão | Cenários Únicos Validados (L2) | Conteúdo Principal |
 | --- | --- | ---: | --- |
-| [`PKG-A-CORPUS-PTBR-v1.0.0`](./PKG-A-CORPUS-PTBR-v1.0.0/) | **Missão A — Corpus Aberto PT-BR** | **26,019** (de 26,116 acertos L1) | Questões e resoluções passo a passo em português (10 famílias: aritmética, modular, MDC/MMC, combinatória, sistemas lineares, primos, recorrência, contagem, logística humanitária e códigos corretores de erro) em JSONL, CSV e Caderno Didático Markdown. |
-| [`PKG-B-ENERGIA-SAUDE-v1.0.0`](./PKG-B-ENERGIA-SAUDE-v1.0.0/) | **Missão B — Energia para a Saúde** | **37,644** (de 47,080 acertos L1 · **27/27 UFs**) | Modelagem energética reproduzível para tipologias públicas do SUS (dimensionamento solar fotovoltaico, otimização tarifária ponta/fora-ponta A4, análise de incerteza climática P10/P50/P90 e autonomia de microrredes com baterias) em JSONL, CSV e Relatório Científico. |
+| [`PKG-A-CORPUS-PTBR-v1.0.0`](./PKG-A-CORPUS-PTBR-v1.0.0/) | **Missão A — Corpus Aberto PT-BR** | **26,072** (de 26,169 acertos L1) | Questões e resoluções passo a passo em português (10 famílias: aritmética, modular, MDC/MMC, combinatória, sistemas lineares, primos, recorrência, contagem, logística humanitária e códigos corretores de erro) em JSONL, CSV e Caderno Didático Markdown. |
+| [`PKG-B-ENERGIA-SAUDE-v1.0.0`](./PKG-B-ENERGIA-SAUDE-v1.0.0/) | **Missão B — Energia para a Saúde** | **37,710** (de 47,161 acertos L1 · **27/27 UFs**) | Modelagem energética reproduzível para tipologias públicas do SUS (dimensionamento solar fotovoltaico, otimização tarifária ponta/fora-ponta A4, análise de incerteza climática P10/P50/P90 e autonomia de microrredes com baterias) em JSONL, CSV e Relatório Científico. |
 
 ---
 
@@ -37,10 +37,10 @@
 
 ## 3. Síntese dos Cenários Simulados na Missão B (Tipologias Parametrizadas — L2 Deduplicado)
 
-- **Dimensionamento Solar Fotovoltaico (`cnes_solar_sus`, 9078 cenários únicos):** Potência total simulada de **2,808,183 kWp**, geração estimada de **4132195.0 MWh/ano** e potencial bruto simulado de **R$ 3,476,825,169/ano**.
-- **Otimização Tarifária Ponta/Fora-Ponta A4 (`aneel_tarifa_hospital`, 9610 cenários únicos):** Redução média simulada de **R$ 70,836/mês por unidade hospitalar** via deslocamento de ponta com armazenamento LFP e retrofit de climatização.
-- **Análise de Incerteza Climática NASA POWER (`vpl_incerteza_saude`, 9584 cenários únicos):** Saldo líquido médio simulado em **P10 (conservador) = R$ 615,023**, **P50 (mediano) = R$ 748,260** e **P90 (favorável) = R$ 881,497**.
-- **Autonomia de Microrredes Críticas (`energia_solar`, 9372 cenários únicos):** Importação residual acumulada de **333,403 kWh** e reserva final de bateria de **366,217 kWh**.
+- **Dimensionamento Solar Fotovoltaico (`cnes_solar_sus`, 9093 cenários únicos):** Potência total simulada de **2,814,322 kWp**, geração estimada de **4141265.4 MWh/ano** e potencial bruto simulado de **R$ 3,484,588,336/ano**.
+- **Otimização Tarifária Ponta/Fora-Ponta A4 (`aneel_tarifa_hospital`, 9626 cenários únicos):** Redução média simulada de **R$ 70,815/mês por unidade hospitalar** via deslocamento de ponta com armazenamento LFP e retrofit de climatização.
+- **Análise de Incerteza Climática NASA POWER (`vpl_incerteza_saude`, 9600 cenários únicos):** Saldo líquido médio simulado em **P10 (conservador) = R$ 615,044**, **P50 (mediano) = R$ 748,280** e **P90 (favorável) = R$ 881,517**.
+- **Autonomia de Microrredes Críticas (`energia_solar`, 9391 cenários únicos):** Importação residual acumulada de **334,478 kWh** e reserva final de bateria de **366,557 kWh**.
 
 ---
 
